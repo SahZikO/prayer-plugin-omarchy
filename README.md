@@ -6,12 +6,12 @@ A mosque icon in the [Omarchy](https://omarchy.org) bar. Click it to see today's
 
 ## Features
 
-- **Today's times:** Fajr, Sunrise, Dhuhr, Asr, Maghrib and Isha, in English and Arabic. The next prayer is highlighted and past ones are dimmed.
-- **Automatic location:** uses GeoClue (GPS / Wi-Fi) when it's available, otherwise a network-based city lookup. Location is re-checked every 30 minutes.
-- **Manual city:** click the city name and search for any city in the world. Times are shown in that city's local time.
-- **Works offline:** times are calculated on your machine, with no prayer-times API.
-- **Official conventions:** `Auto` picks the method for the location's country (Morocco, Algeria, Tunisia, Egypt, Umm al-Qura, Gulf, Diyanet, Karachi, Tehran, ISNA, UOIF, MUIS/JAKIM, or MWL elsewhere).
-- **Notifications** at each prayer time.
+- Fajr, Sunrise, Dhuhr, Asr, Maghrib and Isha, in English and Arabic. The next prayer is highlighted and past ones are dimmed.
+- Automatic location: uses GeoClue (GPS / Wi-Fi) when it's available, otherwise a network-based city lookup. Location is re-checked every 30 minutes.
+- Manual city: click the city name and search for any city in the world. Times are shown in that city's local time.
+- Works offline: times are calculated on your machine, with no prayer-times API.
+- `Auto` calculation method: picks the method for the location's country (Morocco, Algeria, Tunisia, Egypt, Umm al-Qura, Gulf, Diyanet, Karachi, Tehran, ISNA, UOIF, MUIS/JAKIM, or MWL elsewhere).
+- Notifications at each prayer time.
 - Follows your Omarchy theme.
 
 ## Install
@@ -42,8 +42,8 @@ Requires `curl` and `jq`, both of which ship with Omarchy.
 |---|---|
 | Left click | Open or close today's prayer times |
 | Middle click | Re-detect your location |
-| Click the city name / **City** | Search for and pick a city |
-| **Use my location** | Go back to automatic location |
+| Click the city name or the City button | Search for and pick a city |
+| Use my location | Go back to automatic location |
 
 ## Settings
 
